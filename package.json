@@ -33,13 +33,13 @@
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "node-html-parser": "^7.0.2"
+    "node-html-parser": "^9.0.23"
   },
   "devDependencies": {
     "@types/node": "^20",
     "tsx": "^4.19.4",
     "typescript": "^5",
-    "vitest": "^3.2.4"
+    "vitest": "^4.1.12"
   },
   "engines": {
     "node": ">=20"
