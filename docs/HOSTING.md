@@ -43,7 +43,7 @@ Relevant primary references:
 
 ## Long-running Node HTTP service
 
-Use Node.js 20 or newer. The build is `npm ci` followed by `npm run build`. A
+Use Node.js 20.19 or newer. The build is `npm ci` followed by `npm run build`. A
 long-running host starts `node dist/index.js --http`, terminates TLS in front of the
 process, and forwards traffic to the configured port. Because the local-safe default
 bind address is `127.0.0.1`, a container normally sets `MCP_HOST=0.0.0.0`.
