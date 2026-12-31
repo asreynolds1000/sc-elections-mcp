@@ -9,7 +9,7 @@ MCP server combining two South Carolina public data sources:
 - TypeScript, MCP SDK (`@modelcontextprotocol/sdk`), `node-html-parser`
 - No auth required — all public data, no keys
 - Stdio transport by default; an HTTP listener and a Vercel function are also available (see docs/HOSTING.md)
-- Node >= 20 required (`getSetCookie()` for VREMS session cookies)
+- Node >= 20.19 required (`getSetCookie()` for VREMS session cookies)
 
 ## API Base URLs
 

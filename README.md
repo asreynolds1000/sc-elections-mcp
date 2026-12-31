@@ -45,7 +45,7 @@ Add to your `claude_desktop_config.json`:
 }
 ```
 
-Requires **Node.js >= 20**.
+Requires **Node.js >= 20.19**.
 
 ## Tools
 
